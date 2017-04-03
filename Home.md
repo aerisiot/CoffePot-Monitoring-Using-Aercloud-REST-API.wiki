@@ -44,9 +44,8 @@ NodeJs code running Raspberry PI pushes sensors events to Aercloud using REST AP
 
 2. Sample to write value using rpio:
 
-    const rpio = require('rpio');
- 
-    // Open pin in output mode
+    `const rpio = require('rpio');`
+    `// Open pin in output mode`
     `rpio.open(11, rpio.OUTPUT);`
     `rpio.write(11, rpio.HIGH);`
 
