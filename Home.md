@@ -19,9 +19,7 @@ Coffee PoT monitoring application reports whether PoT is empty, half or full usi
 
 1. Provisioning - Provision Aeris SIM using Aerport portal and verify SIM as below.
 
-![](file:///Users/iuser/Downloads/team11-diag%20(1).png)
-
-
+![Image](file:///Users/iuser/Downloads/team11-diag%20(1).png)
 
 Finally setup your coffee pot with below sensors and wire them up.
 
