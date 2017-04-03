@@ -13,15 +13,38 @@ The main objective here is to showcase how Aeris one stop shop ecosystem adds va
 
 Coffee PoT monitoring application reports whether PoT is empty, half or full using sensors attached to it.
 
+**Pre-requisites :**
 
+Before starting with below steps, you must have subscribed to Aeris Aerport portal and must have account id and API keys. The API keys can be obtained once you are logged into Aerport portal.
 
-**Aeris IoT components **
+** Setup Aeris IoT components for Coffee Pot Solution **
 
-1. Provisioning - Provision Aeris SIM using Aerport portal and verify SIM as below.
+1. Aeris SIM Provisioning - Provision Aeris SIM using Aerport portal and verify SIM as below.
 
-![Image](file:///Users/iuser/Downloads/team11-diag%20(1).png)
+2. Aercloud  - Create data model and container for collecting sensor data on Aercloud platform
 
-Finally setup your coffee pot with below sensors and wire them up.
+3. Obtain API keys for your Aeris Account - Three API keys are needed as below.
+
+a. Aeris m2m API for your account
+
+```
+http://iotapi.m2mweb.net:9080/AerAdmin_WS_5_0/rest/devices/network/details?accountID=<account>&deviceProfileId=<device profile id>&email=<user email>&apiKey=<Api key>
+```
+
+b. Aercloud Data cloud API for your container
+
+```
+http://api.aercloud.aeris.com/v1/1/scls/' + deviceID + '/containers/CNT-TEAM-11/contentInstances/?apiKey=' + apiKey;
+```
+
+c. Aeris Analytics APIs for your sensor data usage
+
+```
+https://api-analytics.aeriscloud.com/search/subscription/detail/monthly?accountId=<account id>&apiKey=<Apikey>&searchValue=AER0000007375128&startDate=2016-10&endDate=2017-03&searchCriteria=SUBSCRIPTION_ID
+
+```
+
+**Finally setup your coffee pot with below sensors and wire them up.**
 
 **Hardware Used :**
 
