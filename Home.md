@@ -45,20 +45,24 @@ NodeJs code running Raspberry PI pushes sensors events to Aercloud using REST AP
 
 2. Sample to write value using rpio:
 
-    `const rpio = require('rpio');`
-    `// Open pin in output mode`
+```
+    const rpio = require('rpio');
+    // Open pin in output mode`
 
-    `rpio.open(11, rpio.OUTPUT);`
-    `rpio.write(11, rpio.HIGH);`
+    rpio.open(11, rpio.OUTPUT);
+    rpio.write(11, rpio.HIGH);
+```
 
 3. Sample to listen for sensor data change:
 
-    `const rpio = require('rpio');`
+```
+    const rpio = require('rpio');
 
-    `rpio.open(11, rpio.INPUT); // Open pin in input mode`
+    rpio.open(11, rpio.INPUT); // Open pin in input mode
 
-    `rpio.poll(11, (pin) => {console.log(``Pin ${pin} is currently set ${(rpio.read(11) ? 'high' : 'low')}``);`
+    rpio.poll(11, (pin) => {console.log(`Pin ${pin} is currently set ${(rpio.read(11) ? 'high' : 'low')}`);
 
+```
 
 **Aeris IoT components **
 
