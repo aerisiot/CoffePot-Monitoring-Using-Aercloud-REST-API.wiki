@@ -13,7 +13,19 @@ The main objective here is to showcase how Aeris one stop shop ecosystem adds va
 
 Coffee PoT monitoring application reports whether PoT is empty, half or full using sensors attached to it.
 
-Hardware Used :
+
+
+**Aeris IoT components **
+
+1. Provisioning - Provision Aeris SIM using Aerport portal and verify SIM as below.
+
+![](file:///Users/iuser/Downloads/team11-diag%20(1).png)
+
+
+
+Finally setup your coffee pot with below sensors and wire them up.
+
+**Hardware Used :**
 
 * Rasberry Pie
 * One Laser beam sensor
@@ -63,7 +75,3 @@ NodeJs code running Raspberry PI pushes sensors events to Aercloud using REST AP
     rpio.poll(11, (pin) => {console.log(`Pin ${pin} is currently set ${(rpio.read(11) ? 'high' : 'low')}`);
 
 ```
-
-**Aeris IoT components **
-
-
