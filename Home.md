@@ -17,7 +17,7 @@ Coffee PoT monitoring application reports whether PoT is empty, half or full usi
 
 Before starting with below steps, you must have subscribed to Aeris Aerport portal and must have account id and API keys. The API keys can be obtained once you are logged into Aerport portal.
 
-** Setup Aeris IoT components for Coffee Pot Solution **
+**Setup Aeris IoT components for Coffee Pot Solution**
 
 1. Aeris SIM Provisioning - Provision Aeris SIM using Aerport portal and verify SIM as below.
 
