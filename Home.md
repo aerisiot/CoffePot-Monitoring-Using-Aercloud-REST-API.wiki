@@ -2,7 +2,7 @@ How to develop E2E IoT solution using Aeris IoT ecosystem which includes below c
 
 1. **Aerport portal** to provisioning SIMs and enabling connectivity
 2. **Aercloud Data cloud** for sensor data collection
-2. **Aeris Connectivity APIs ** for monitoring various details of SIM
+2. **Aeris Connectivity APIs** for monitoring various details of SIM
 3. **Aeris Analytics APIs** for monitoring IoT data usage related information.
 
 **The Sample Coffee PoT monitoring IoT application is explained here using above Aeris IoT components**
@@ -57,6 +57,7 @@ NodeJs code running Raspberry PI pushes sensors events to Aercloud using REST AP
     `rpio.open(11, rpio.INPUT); // Open pin in input mode`
 
     `rpio.poll(11, (pin) => {console.log(`Pin ${pin} is currently set ${(rpio.read(11) ? 'high' : 'low')}`);});`
+
 
 **Aeris IoT components **
 
